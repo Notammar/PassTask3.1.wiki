@@ -13,8 +13,6 @@
 A transfer student that has just started the course of Computer Science. Currently looking forward to learn more different types of languages and methods that could be used in the far future.
 
 <img src = "https://user-images.githubusercontent.com/71079571/94005124-6489d180-fdd0-11ea-85be-b98f50e001dd.jpg" width = "200" height = "200">
-![GamePlay](https://user-images.githubusercontent.com/71079571/94010440-84bd8e80-fdd8-11ea-8884-71e8520fbfc0.PNG)
-![PrivacyPolicy](https://user-images.githubusercontent.com/71079571/94010452-89824280-fdd8-11ea-8211-d4bdcf10a68e.PNG)
 
 3.Kho Ye Sheng - 101222407 
 I'm a 2nd year student who is currently enrolled in the BA-ICT course in Swinburne Sarawak. I am looking to learn basic knowledge about information and communication technology which could definitely help me in pursuing my dream.
