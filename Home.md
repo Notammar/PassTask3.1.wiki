@@ -1,4 +1,4 @@
-# **Team and Title Details**
+# **Snake Game**
 
 ## Team Members
 
@@ -17,4 +17,4 @@ A transfer student that has just started the course of Computer Science. Current
 3.Kho Ye Sheng - 101222407 
 I'm a 2nd year student who is currently enrolled in the BA-ICT course in Swinburne Sarawak. I am looking to learn basic knowledge about information and communication technology which could definitely help me in pursuing my dream.
 
-## Snake Game
+## Description
