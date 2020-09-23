@@ -7,3 +7,7 @@
 ![George](https://user-images.githubusercontent.com/71178420/94004423-3f489380-fdcf-11ea-862f-7c3048ac037f.jpg)
 2.George Chan Tze Hui - 101213634
 A transfer student that has just started the course of Computer Science. Currently looking forward to learn more different types of languages and methods that could be used in the far future.
+
+![Sheng](https://user-images.githubusercontent.com/71079571/94005124-6489d180-fdd0-11ea-85be-b98f50e001dd.jpg)
+3.Kho Ye Sheng - 101222407 
+I'm a 2nd year student who is currently enrolled in the BA-ICT course in Swinburne Sarawak. I am looking to learn basic knowledge about information and communication technology which could definitely help me in pursuing my dream.
