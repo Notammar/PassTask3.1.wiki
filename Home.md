@@ -18,3 +18,7 @@ A transfer student that has just started the course of Computer Science. Current
 I'm a 2nd year student who is currently enrolled in the BA-ICT course in Swinburne Sarawak. I am looking to learn basic knowledge about information and communication technology which could definitely help me in pursuing my dream.
 
 ## Description
+
+Overview of the Gameplay: Snake was a game developed for monochrome phones initially. The whole logic of the game revolves around the player having to maneuver the snake in a squared dimension. The snake in turn grows in length when it collects points, the score count increases. It has certain scenarios, for some the trail of the snake has a fixed position. A variety of variants have come up since the launch of the basic snake xenzia game.
+
+
