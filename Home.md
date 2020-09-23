@@ -21,6 +21,27 @@ I'm a 2nd year student who is currently enrolled in the BA-ICT course in Swinbur
 
 Snake Game is a game that was initially developed for monochrome phones. The main target of the game is for the players to compete with the highscore that could be obtained throughout the game. The game started with basic graphic of black and white accompanied with only limited music in the background. Due to the popularity of the game rising quickly, several varieties of snake games have been made with better graphics and more music have been added in the background. With this, the game has been deployed onto several platforms such as:- IOS, Android, Windows and etc. 
 
+## Gameplay
+The objective of the game is to control a snake around a wide area and eat pellets while defeating and consuming other players in order to gain mass to grow in size and length. Once the players are spawned in game, the avatar remains in constant motion. If the player's snake's head collides into other part of another a snake, the player will die turning their body into bright, shinning pellets for other players to consume.
+
+### Instructions
+1. When the player boost, their avatar will move faster at the cost of losing a certain amount of mass which cause the avatar to shrink. 
+2. When the player collide into other snake's part, the avatar will die.
+3. Trap the other to prevent the player from escaping.
+4. Beware of the border of the area (The avatar will die if it hits the border).
+5. Leaderboard will be showed in the game.
+
+### Movements
+* PC users
+1. Use the mouse to move the snake into desired directions.
+2. Press or hold spacebar or left/right mouse button to boost the avatar.
+3. Release the button to stop the boost.
+
+* Mobile users
+1. Tap on the screen to move the snake into desired directions.
+2. Double tap the screen and then hold the screen to boost the avatar.
+3. Release the screen to stop the boost.
+
 ## Game screens and User Interface
 <img src = "https://user-images.githubusercontent.com/71079571/94010278-4aec8800-fdd8-11ea-87ca-755986386cac.PNG" width = "500" height = "300">
 
@@ -50,6 +71,8 @@ After the game ends, the final score of the player will be shown and they can ch
 <img src = "https://user-images.githubusercontent.com/71079571/94011868-9dc73f00-fdda-11ea-8cd3-2cb792f67452.PNG" width = "700" height = "450">
 
 The flowchart above shows how the user will be able to interact with the game.
+
+
 
 
 
