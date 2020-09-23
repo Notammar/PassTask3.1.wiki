@@ -1,8 +1,7 @@
 **Team and Title Details**
 
-![Ammar](https://user-images.githubusercontent.com/71178743/94004905-d8b77b80-fdb6-11ea-92a3-fca0440571c3.jpg)
-1.Ammar Shaukat - 100086848: I'm a student enrolled at Swinburne Sarawak and currently pursuing my fourth semester in BA-ICT. I have a keen interest in programming languages as well as mobile and web development. 
 ![Ammar (1)](https://user-images.githubusercontent.com/71178743/94005988-942cdf80-fdb8-11ea-8324-f0fb783cff81.jpg)
+1.Ammar Shaukat - 100086848: I'm a student enrolled at Swinburne Sarawak and currently pursuing my fourth semester in BA-ICT. I have a keen interest in programming languages as well as mobile and web development. 
 
 
 ![George](https://user-images.githubusercontent.com/71178420/94004423-3f489380-fdcf-11ea-862f-7c3048ac037f.jpg)
