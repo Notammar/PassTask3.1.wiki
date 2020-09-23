@@ -5,5 +5,5 @@
 
 
 ![George](https://user-images.githubusercontent.com/71178420/94004423-3f489380-fdcf-11ea-862f-7c3048ac037f.jpg)
-George Chan Tze Hui - 101213634
+2.George Chan Tze Hui - 101213634
 A transfer student that has just started the course of Computer Science. Currently looking forward to learn more different types of languages and methods that could be used in the far future.
