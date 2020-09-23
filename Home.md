@@ -21,8 +21,9 @@ I'm a 2nd year student who is currently enrolled in the BA-ICT course in Swinbur
 
 Snake Game is a game that was initially developed for monochrome phones. The main target of the game is for the players to compete with the highscore that could be obtained throughout the game. The game started with basic graphic of black and white accompanied with only limited music in the background. Due to the popularity of the game rising quickly, several varieties of snake games have been made with better graphics and more music have been added in the background. With this, the game has been deployed onto several platforms such as:- IOS, Android, Windows and etc. 
 
-## Game screens and user interface
+## Game screens and User Interface
 <img src = "https://user-images.githubusercontent.com/71079571/94010278-4aec8800-fdd8-11ea-87ca-755986386cac.PNG" width = "500" height = "300">
+After starting the program, the player is required to enter their nickname before starting the game. Other than that, there are several functions that can be done such as changing the character skin, sharing the game, changing the graphics quality and view information about the game. 
 <img src = "https://user-images.githubusercontent.com/71079571/94010440-84bd8e80-fdd8-11ea-8884-71e8520fbfc0.PNG" width = "500" height = "300">
 <img src = "https://user-images.githubusercontent.com/71079571/94010452-89824280-fdd8-11ea-8211-d4bdcf10a68e.PNG" width = "500" height = "300">
 <img src = "https://user-images.githubusercontent.com/71079571/94010486-9737c800-fdd8-11ea-8b8b-43584100ea71.PNG" width = "500" height = "300">
