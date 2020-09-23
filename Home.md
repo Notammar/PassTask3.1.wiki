@@ -52,6 +52,8 @@ After the game ends, the final score of the player will be shown and they can ch
 ## Flowchart
 <img src = "https://user-images.githubusercontent.com/71079571/94011868-9dc73f00-fdda-11ea-8cd3-2cb792f67452.PNG" width = "700" height = "450">
 
+The flowchart above shows how the user will be able to interact with the game.
+
 
 
 
