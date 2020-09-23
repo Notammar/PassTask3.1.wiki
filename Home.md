@@ -1,4 +1,4 @@
-**Team and Title Details**
+# **Team and Title Details**
 
 <img src = "https://user-images.githubusercontent.com/71178743/94005988-942cdf80-fdb8-11ea-8324-f0fb783cff81.jpg" width  = "200" height = "200">
 
