@@ -73,7 +73,15 @@ After the game ends, the final score of the player will be shown and they can ch
 The flowchart above shows how the user will be able to interact with the game.
 
 
+##Assets.
 
+The things required for the assets in building the game are as follows:
+
+* The foremost screen would be the intro which includes the logo, the textbox where the user inputs their name for the leaderboard and play active button to initiate the game. Furthermore. we need to include the logos which links to the social media accounts including twitter and facebook.
+* Once the user presses 'play', you would need to add a background image and an image of the snake that overlaps the background to move on it.  The different colored 'token' images that the snake collect. We have to add the leaderboard where the user after inputting their name can see the score on it.
+* We need to add another logo image for the privacy policy and add html text for it.
+* Another page, that includes the images of the social media icons and their links so the user can follow the game's updates through it.
+* Lastly, the last page depicts the user's score at the end of the game and you can commence the game again after clicking on the 'play' button. The user can also share their game score on social media accounts associated with the user.
 
 
 
