@@ -29,7 +29,7 @@ Snake Game is a game that was initially developed for monochrome phones. The mai
 <img src = "https://user-images.githubusercontent.com/71079571/94010452-89824280-fdd8-11ea-8211-d4bdcf10a68e.PNG" width = "500" height = "300">
 <img src = "https://user-images.githubusercontent.com/71079571/94010486-9737c800-fdd8-11ea-8b8b-43584100ea71.PNG" width = "500" height = "300">
 <img src = "https://user-images.githubusercontent.com/71079571/94010458-8be49c80-fdd8-11ea-80e4-ce3f57880df0.PNG" width = "500" height = "300">
-<img src = "https://user-images.githubusercontent.com/71079571/94011868-9dc73f00-fdda-11ea-8cd3-2cb792f67452.PNG" width = "1000" height = "650">
+<img src = "https://user-images.githubusercontent.com/71079571/94011868-9dc73f00-fdda-11ea-8cd3-2cb792f67452.PNG" width = "700" height = "450">
 
 
 
