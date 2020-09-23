@@ -41,8 +41,13 @@ This page shows the privacy policy and information about the game.
 
 <img src = "https://user-images.githubusercontent.com/71079571/94010486-9737c800-fdd8-11ea-8b8b-43584100ea71.PNG" width = "500" height = "300">
 
+This page provides links which will redirect users to the social media account of the game.
+
+
 
 <img src = "https://user-images.githubusercontent.com/71079571/94010458-8be49c80-fdd8-11ea-80e4-ce3f57880df0.PNG" width = "500" height = "300">
+
+After the game ends, the final score of the player will be shown and they can choose to share the result with others through the link below. They can also choose to play over again by clicking the "Play Again" button.
 
 ## Flowchart
 <img src = "https://user-images.githubusercontent.com/71079571/94011868-9dc73f00-fdda-11ea-8cd3-2cb792f67452.PNG" width = "700" height = "450">
