@@ -19,6 +19,6 @@ I'm a 2nd year student who is currently enrolled in the BA-ICT course in Swinbur
 
 ## Description
 
-Overview of the Gameplay: Snake was a game developed for monochrome phones initially. The whole logic of the game revolves around the player having to maneuver the snake in a squared dimension. The snake in turn grows in length when it collects points, the score count increases. It has certain scenarios, for some the trail of the snake has a fixed position. A variety of variants have come up since the launch of the basic snake xenzia game.
+Overview of the Gameplay: Snake was a game developed for monochrome phones initially. The whole logic of the game revolves around the player having to maneuver the snake in a squared dimension. The snake in turn grows in length when it collects points, the score count increases. It has certain scenarios, for some the trail of the snake has a fixed position. A variety of variants have come up since the launch of the basic snake xenzia game. Foremost, it was targeted on Nokia phones but after its increasing demand, other variants were created for Android and iOS as well resulting in a larger target audience.
 
 
