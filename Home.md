@@ -21,4 +21,7 @@ I'm a 2nd year student who is currently enrolled in the BA-ICT course in Swinbur
 
 Snake Game is a game that was initially developed for monochrome phones. The main target of the game is for the players to compete with the highscore that could be obtained throughout the game. The game started with basic graphic of black and white accompanied with only limited music in the background. Due to the popularity of the game rising quickly, several varieties of snake games have been made with better graphics and more music have been added in the background. With this, the game has been deployed onto several platforms such as:- IOS, Android, Windows and etc. 
 
+![MainMenu](https://user-images.githubusercontent.com/71079571/94010278-4aec8800-fdd8-11ea-87ca-755986386cac.PNG)
+
+
 
