@@ -26,9 +26,22 @@ Snake Game is a game that was initially developed for monochrome phones. The mai
 
 After starting the program, the player is required to enter their nickname before starting the game. Other than that, there are several functions that can be done such as changing the character skin, sharing the game, changing the graphics quality and view information about the game. 
 
+
 <img src = "https://user-images.githubusercontent.com/71079571/94010440-84bd8e80-fdd8-11ea-8884-71e8520fbfc0.PNG" width = "500" height = "300">
+
+The player is required to control their character and collect the "tokens" which allows them grow in length of their character. They will compete with other players by seeing who has the highest score through the leaderboard. Whenever the player loses his character, a sound will be played which will bring the player back to the main menu.
+
+
+ 
 <img src = "https://user-images.githubusercontent.com/71079571/94010452-89824280-fdd8-11ea-8211-d4bdcf10a68e.PNG" width = "500" height = "300">
+
+This page shows the privacy policy and information about the game.
+
+
+
 <img src = "https://user-images.githubusercontent.com/71079571/94010486-9737c800-fdd8-11ea-8b8b-43584100ea71.PNG" width = "500" height = "300">
+
+
 <img src = "https://user-images.githubusercontent.com/71079571/94010458-8be49c80-fdd8-11ea-80e4-ce3f57880df0.PNG" width = "500" height = "300">
 
 ## Flowchart
